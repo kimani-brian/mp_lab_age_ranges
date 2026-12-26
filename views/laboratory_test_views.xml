@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_acs_lab_test_form_age_ranges" model="ir.ui.view">
+        <field name="name">acs.lab.test.form.age.ranges</field>
+        <field name="model">acs.lab.test</field>
+        <field name="inherit_id" ref="acs_laboratory.hms_test_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='range_line_ids']/list/field[@name='age']" position="replace">
+                <field name="age_range" required="1" placeholder="e.g. 1-14 or 65+"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
